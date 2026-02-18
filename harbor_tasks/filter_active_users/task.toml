@@ -1,0 +1,21 @@
+[metadata]
+name = "filter_active_users"
+version = "0.1.0"
+summary = "Filter active users from a JSON list and sort them."
+description = "The agent must read a JSON file, filter for users with 'active' status, and output the result sorted by name."
+difficulty = "easy"
+category = "data_processing"
+tags = ["json", "filtering", "sorting"]
+
+[agent]
+# Configuration for the agent environment if specific tools/permissions were needed
+# For this task, defaults are sufficient.
+
+[environment]
+image = "python:3.13-slim"
+memory_mb = 512
+storage_mb = 512
+
+[verifier]
+type = "custom"
+command = ["bash", "tests/test.sh"]

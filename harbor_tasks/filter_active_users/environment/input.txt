@@ -1,0 +1,44 @@
+[
+  {
+    "id": 101,
+    "name": "Alice Smith",
+    "email": "alice@example.com",
+    "status": "active",
+    "signup_date": "2023-01-15"
+  },
+  {
+    "id": 102,
+    "name": "Bob Jones",
+    "email": "bob@example.com",
+    "status": "inactive",
+    "signup_date": "2023-02-20"
+  },
+  {
+    "id": 103,
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "status": "active",
+    "signup_date": "2023-03-10"
+  },
+  {
+    "id": 104,
+    "name": "Diana Prince",
+    "email": "diana@example.com",
+    "status": "suspended",
+    "signup_date": "2023-04-05"
+  },
+  {
+    "id": 105,
+    "name": "Evan Wright",
+    "email": "evan@example.com",
+    "status": "active",
+    "signup_date": "2023-05-12"
+  },
+  {
+    "id": 106,
+    "name": "Fiona Green",
+    "email": "fiona@example.com",
+    "status": "inactive",
+    "signup_date": "2023-06-18"
+  }
+]
